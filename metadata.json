@@ -1,0 +1,6 @@
+{
+  "name": "AI Bug Finder",
+  "description": "An AI-powered tool that analyzes websites to find potential UI/UX, functional, performance, and security bugs.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
